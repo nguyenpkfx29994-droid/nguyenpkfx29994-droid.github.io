@@ -1,0 +1,413 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0px;
+  padding: 0px;
+}
+
+/*Banner*/
+.title {
+  position: absolute;
+  top: 30%;
+  left: 45%;
+  text-transform: capitalize;
+  color: rgb(255, 255, 255);
+}
+
+.image {
+  text-align: center;
+  position: relative;
+}
+
+#banner {
+  height: 600px;
+}
+
+/*Navbar*/
+.topnav a {
+  color: #333;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+}
+
+.topnav>div {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #eeeeee;
+}
+
+.topnav>div p {
+  margin: 0px 0px 7px 0px;
+}
+
+.topnav>div h2 {
+  margin: 7px 0px 0px 0px;
+}
+
+.topnav {
+  align-items: center;
+  margin-top: 0px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.navtitle {
+  color: lightgray;
+  font-size: 12;
+}
+
+.topnav>div:first-child {
+  border-left: none;
+}
+
+.topnav a i {
+  font-size: 14px;
+}
+
+.topnav i {
+  color: #08a0e9;
+}
+
+.navname {
+  font-weight: bold;
+  font-size: 25px;
+  line-height: 1.2;
+}
+
+/*Thông tin cá nhân*/
+
+.ttcn {
+  grid-template-columns: 50% 50%;
+  display: grid;
+  background-color: #f5f5f5;
+  color: #808080
+}
+
+.section-title {
+  color: black;
+  font-weight: normal;
+  margin: 20px
+}
+
+.mission-content {
+  padding-left: 200px;
+}
+
+.mission-desc {
+  text-align: justify;
+  margin: 50px 70px 0px 30px;
+}
+
+.bio {
+  background-color: #f0f0f0;
+}
+
+.bio-section-little {
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.bio-section-ans::before {
+  content: " : ";
+}
+
+.bio-section-ans {
+  color: #808080
+}
+
+.bio-section-ques {
+  color: #000;
+}
+
+.bio-section-main {
+  margin-left: 50px;
+}
+
+.icon {
+  margin-bottom: 10px;
+  color: #08a0e9;
+}
+
+.icon:hover {
+  cursor: pointer;
+}
+
+/*Thông tin nghề nghiệp*/
+.ttnn {
+  display: grid;
+  padding-right: 80px;
+  margin-bottom: 50px;
+}
+
+.row {
+  display: grid;
+  grid-column-gap: 80px;
+  grid-template-columns: 33% 33% 33%;
+  margin: 25px 200px 10px 200px;
+}
+
+.ttnn-section {
+  border: #d3d3d3 solid 2px;
+}
+
+.ttnn i {
+  color: #000;
+}
+
+.ttnn-section-head {
+  display: grid;
+  grid-template-columns: 75% 25%;
+  margin: 20px;
+}
+
+.ttnn-section-head-title {
+  text-align: left;
+  margin-left: 11px;
+}
+
+.ttnn-section-head-icon {
+  text-align: center;
+  font-size: 50px;
+}
+
+.ttnn-section-head-icon i {
+  margin-top: 10px;
+  font-weight: normal;
+}
+
+.ttnn-section-body {
+  grid-template-columns: 100%;
+}
+
+.ttnn-section-body-title {
+  margin: 0px 0px 0px 10px;
+  text-align: left;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.ttnn-section-body-current {
+  border: #1680fb 4px solid;
+  background-color: #1680fb;
+  border-radius: 15%;
+  color: #fff;
+}
+
+.ttnn-section-body-time {
+  display: inline-block;
+  margin: 10px 0px 0px 10px;
+  font-size: small;
+}
+
+.ttnn-section-body-list p::before {
+  content: " - ";
+}
+
+.ttnn-section-body-list p {
+  margin: 10px 25px 7px 5px;
+}
+
+.ttnn-section-body-part {
+  margin: 20px 5px 25px 20px;
+  align-items: center;
+}
+
+.ttnn-icon {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  text-align: center;
+}
+
+.ttnn-icon i {
+  font-size: 15px;
+  border: #48d4aa 5px solid;
+  border-radius: 50%;
+  text-align: left;
+  margin: 0px;
+  padding: 10px;
+}
+
+#ttnn-section-icon-main {
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+}
+
+.ttnn-section-icon-columns {
+  grid-template-rows: 50% 50%;
+}
+
+.blue-bar {
+  background: #199cdb;
+  border: #199cdb 30px;
+  border-radius: 15%;
+  display: inline-block;
+  height: 2px;
+  margin-right: 10px;
+  width: 45px;
+}
+
+.gray-bar {
+  background: #d3d3d3;
+  border: #d3d3d3 30px;
+  border-radius: 15%;
+  display: inline-block;
+  height: 2px;
+  margin-right: 10px;
+  width: 45px;
+}
+
+.fundamental::after {
+  content: ": Fundamental";
+}
+
+.intermediate::after {
+  content: ": Intermediate";
+}
+
+#ielts::after {
+  content: " - IELTS 7.0";
+}
+
+/*Chứng Chỉ*/
+.certificate {
+  display: block;
+  grid-template-rows: 50% 50%;
+}
+
+.cert-row {
+  display: inline-flex;
+}
+
+.cert-main {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  margin: 0px 20px 20px 0px;
+}
+
+.cert-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.cert-image {
+  /*1123x559*/
+  width: 90%;
+  height: 90%;
+  margin: 10px 10px 0px 10px;
+}
+.cert-image-js {
+  width: 327.04px;
+  height: 159.1px;
+  margin: 10px 10px 0px 10px;
+}
+
+.desc::before {
+  content: "- "
+}
+
+#border {
+  color: #d6c08d;
+  border: #d6c08d 1px solid;
+}
+
+#top-left {
+  border-right: #d6c08d 1px solid;
+}
+
+#top-right {
+  border-left: #d6c08d 1px solid;
+  ;
+}
+
+/*Dự án*/
+.projects {
+  margin-bottom: 50px;
+  padding-right: 80px;
+}
+.projects img {
+  width: 100%;
+  height: 90%;
+}
+#projects-row-one {
+  padding-bottom: 19.2px;
+}
+
+.table {
+  display: grid;
+  grid-template-rows: 33% 33% 33%;
+}
+
+.table tr {
+  border-top: rgb(0, 0, 0, 0.25) solid 1px;
+  border-bottom: rgb(0, 0, 0, 0.25) solid 1px;
+  display: grid;
+  grid-template-columns: 25% 75%;
+}
+
+.projects-title {
+  text-transform: uppercase;
+  font-size: large;
+  position: relative;
+}
+
+.projects-grid {
+  display: grid;
+  grid-column-gap: 80px;
+  grid-template-columns: 33% 33% 33%;
+  margin: 25px 200px 10px 200px;
+}
+
+.projects-bio {
+  padding: 1px 0px 0px 10px;
+}
+
+.projects-section>div {
+  border: rgb(0, 0, 0, 0.25) solid 1px;
+  padding: 5px;
+}
+
+
+.projects-section table {
+  border: rgb(0, 0, 0, 0.25) solid 1px;
+  padding: 0px;
+}
+
+.projects-time {
+  background-color: #1680fb;
+  border: #1680fb 5px solid;
+  border-radius: 25%;
+  color: #fff;
+}
+
+.projects-bio>div {
+  padding: 3px;
+  display: inline-block;
+}
+/*Footer*/
+.footer {
+  text-align: center;
+  padding: 30px;
+  background-color: rgb(211, 211, 211, 0.3);
+}
+.footer>div:hover {
+  cursor: pointer;
+}
+.footer>div {
+  display: inline-block;
+  margin: 0px 10px 0px 10px;
+}
+.footer>div i {
+  color: #08a0e9;
+  font-size: 25px;
+}
